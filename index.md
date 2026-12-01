@@ -125,7 +125,7 @@ Superviser: Neda Moayerian
 
 **B.Sc. Urban Planning** — *Pars University of Architecture and Art* (Sep 2018 - Aug 2022)  
 Thesis: *Crisis management and resilience of the city during the epidemic (Covid-19)*  
-- **GPA: 18.60/20 (3.89 of 4), Thesis grade: 19/20**
+- **GPA: 18.60/20 (3.845 of 4), Thesis grade: 19/20**
 Superviser: Alireza Ghahari 
 
 ---
