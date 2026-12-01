@@ -191,7 +191,7 @@ Superviser: Alireza Ghahari
 - **Applied Research:** Literature reviews, policy and document analysis, and evidence-based urban planning
 
 ### Design, Visualization & Productivity
-- **Design & Technical Drawing:** AutoCAD, Revit, Photoshop
+- **Design & Technical Drawing:** AutoCAD, Revit, Photoshop, Sketchup
 - **Office & Project Management:** Microsoft Office, Microsoft Project
 
 ---
